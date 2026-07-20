@@ -1,0 +1,4 @@
+type,latitude,longitude,country_name,ip,country,city
+weather,37.55,127.0,,,,
+country,,,Korea (Republic of),,,
+ip,,,,8.8.8.8,US,Mountain View
